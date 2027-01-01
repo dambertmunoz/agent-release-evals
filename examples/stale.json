@@ -1,0 +1,8 @@
+{
+  "candidate": { "ios": "421", "android": "812", "api": "orders-v7" },
+  "reports": {
+    "ios": { "revision": "421", "status": "passed" },
+    "android": { "revision": "811", "status": "passed" },
+    "api": { "revision": "orders-v7", "status": "passed" }
+  }
+}
